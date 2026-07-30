@@ -1,5 +1,7 @@
 # Data Science Tools and Ecosystem
 
+**[Try the live interactive demo](https://sohan-live-project-lab.miryalkarsohan.chatgpt.site/#ecosystem)**
+
 An introductory Jupyter Notebook that maps the languages, libraries, platforms, and development tools commonly used in data science. The project was completed as part of the IBM Data Science curriculum and includes small Python exercises that demonstrate notebook-based computation.
 
 ## What the notebook covers
